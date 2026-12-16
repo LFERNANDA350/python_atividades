@@ -1,0 +1,16 @@
+print("Bem-vindo(a)! Vamos fazer uma entrevista rapida.")
+
+nome = input("qual é o seu nome?")
+area_interesse = input("qual a sua area de interesse?")
+disponibilidade = input("qual a sua disponibilidade?")
+nivel = input("qual é o seu nivel de conhecimento?")
+
+print("=============================")
+print("RESUMO DA ENTREVISTA")
+print("-----------------------------")
+print("nome , nanda")
+print("Area de interesse, TI")
+print("Disponibilidade, noite")
+print("Nivel, iniciante")
+print("=============================")
+print("Obrigado(a), Nanda! Em breve entraremos em contato.")
